@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A compassionate nurse holding an elderly patient's hand in a bright, clean room.",
+      "imageUrl": "https://images.unsplash.com/photo-1721114989769-0423619f03d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxudXJzZSUyMHBhdGllbnR8ZW58MHx8fHwxNzYxNDExNTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nurse patient"
+    },
+    {
+      "id": "about-us-image",
+      "description": "A smiling female nurse in uniform standing in a modern home environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1623854767633-6b0291111690?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bnVyc2UlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEzNzM1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nurse portrait"
+    }
+  ]
 }
