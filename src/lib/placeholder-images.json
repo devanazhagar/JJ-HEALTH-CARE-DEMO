@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "A compassionate nurse holding an elderly patient's hand in a bright, clean room.",
-      "imageUrl": "https://images.unsplash.com/photo-1721114989769-0423619f03d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxudXJzZSUyMHBhdGllbnR8ZW58MHx8fHwxNzYxNDExNTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "nurse patient"
+      "description": "A healthcare professional providing in-home care to a patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1584515933487-779824d29309?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwY2FyZSUyMGhvbWV8ZW58MHx8fHwxNzYxNDA5Mjg4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "home care"
     },
     {
       "id": "about-us-image",
